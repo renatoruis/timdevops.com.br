@@ -2,7 +2,7 @@
 author = 'Tim DevOps'
 title = 'DEVX: como um único DevOps dá conta da infra de uma empresa com mais de 200 colaboradores'
 date = 2026-12-17T10:00:00-03:00
-draft = true
+draft = false
 description = "Infra, código, gestão e IA ajudando: a história do painel interno que eu fui construindo ao longo dos meses"
 tags = ["devops", "platform-engineering", "developer-experience", "kubernetes", "gitops", "ia", "carreira"]
 +++
